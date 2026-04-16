@@ -1,0 +1,34 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    width: 300px;
+}
+
+h2 {
+    color: #1a73e8;
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+p {
+    margin: 8px 0;
+    color: #444;
+}
+
+span {
+    font-weight: bold;
+    color: #1a73e8;
+    float: right;
+}

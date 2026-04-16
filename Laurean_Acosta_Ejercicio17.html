@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<style>
+/* Le da estilo al contenedor del formulario, con fondo gris claro, bordes redondeados y espaciado interno */
+form {  
+  border-radius: 5px;     
+  background-color: #f2f2f2;
+  padding: 20px;
+}
+
+/* Le da un estilo las etiquetas del formulario, las coloca en una línea completa, apiladas verticalmente */
+label {display: block;}
+
+/* les da estilo a los campos de entrada de texto y listas desplegables con ancho completo, bordes y espaciado */
+input[type=text], select {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+/* Les da estilo al botón de envío: fondo rojo, texto blanco, ancho completo y bordes redondeados */
+input[type=submit] {
+  width: 100%;
+  background-color: red;
+  color: white;
+  padding: 14px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+/* Da el efecto interactivo del raton logrando cambiar a verde cuando se pasa el ratón sobre él */
+input[type=submit]:hover {    
+  background-color: #45a049;
+} 
+</style>
+<body>
+
+<h2>Style an HTML Form with CSS</h2>
+
+<form action="/action_page.php">
+  <label for="fname">First Name</label>
+  <input type="text" id="fname" name="firstname" placeholder="Your name..">
+
+  <label for="lname">Last Name</label>
+  <input type="text" id="lname" name="lastname" placeholder="Your last name..">
+
+  <label for="country">Country</label>
+  <select id="country" name="country">
+    <option value="australia">Australia</option>
+    <option value="canada">Canada</option>
+    <option value="usa">USA</option>
+  </select>
+  
+  <input type="submit" value="Submit">
+</form>
+
+</body>
+</html>

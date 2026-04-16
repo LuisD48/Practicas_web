@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Practica 9</title>
+</head>
+<body>
+
+    <h1>Formulario</h1>
+
+    <form>
+        <div class="linea">
+            Nombre: <input type="text" name="nombre">
+        </div>
+
+        <div class="linea">
+            Correo Electrónico: <input type="email" name="correo">
+        </div>
+
+        <div class="linea">
+            Género: 
+            <input type="radio" name="genero" value="m"> Masculino
+            <input type="radio" name="genero" value="f"> Femenino
+        </div>
+
+        <div class="linea">
+            País: 
+            <select name="pais">
+                <option value="ar">Argentina</option>
+                <option value="br">Brasil</option>
+                <option value="cl">Chile</option>
+                <option value="mx">México</option>
+                <option value="co">Colombia</option>
+                <option value="es">España</option>
+                <option value="us">Estados Unidos</option>
+                <option value="otro">Otro</option>
+            </select>
+        </div>
+
+        <div class="linea">
+            Intereses: 
+            <input type="checkbox" name="interes" value="musica"> Música
+            <input type="checkbox" name="interes" value="deportes"> Deportes
+            <input type="checkbox" name="interes" value="lectura"> Lectura
+        </div>
+
+        <button type="submit">Enviar</button>
+    </form>
+
+</body>
+</html>

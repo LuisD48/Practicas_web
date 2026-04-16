@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario Completo</title>
+</head>
+<body>
+
+    <h1>Formulario</h1>
+
+    <form>
+        <div class="campo">
+            <label>Nombre:</label>
+            <input type="text" name="nombre">
+        </div>
+
+        <div class="campo">
+            <label>Correo Electrónico:</label>
+            <input type="email" name="correo">
+        </div>
+
+        <div class="campo">
+            <label>Género:</label>
+            <input type="radio" id="masculino" name="genero" value="M">
+            <label for="masculino">Masculino</label>
+            
+            <input type="radio" id="femenino" name="genero" value="F">
+            <label for="femenino">Femenino</label>
+        </div>
+
+        <div class="campo">
+            <label for="pais">País:</label>
+            <select id="pais" name="pais">
+                <option value="ar">Argentina</option>
+                <option value="br">Brasil</option>
+                <option value="cl">Chile</option>
+                <option value="mx">México</option>
+                <option value="co">Colombia</option>
+                <option value="es">España</option>
+                <option value="us">Estados Unidos</option>
+                <option value="otro">Otro</option>
+            </select>
+        </div>
+
+        <button type="submit">Enviar</button>
+    </form>
+
+</body>
+</html>
